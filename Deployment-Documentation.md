@@ -14,3 +14,15 @@ Extract all and choose folder for contents.
 * Earnings_Call_Analyzer/data/transcripts 
 * Use same .txt file present
 * Follow format: ticker_quarter_month_day_year.txt
+
+2. Provide Earnings Day with respective Ticker in:
+* Earnings_Call_Analyzer/data/earnings_dates.csv
+
+3. `cd to Earnings_Call_analyzer`
+* execute `python src\enhanced_parse_transcripts.py`
+* execute `python src/price_data_collector.py`
+* execute `python src/sentiment_transcript.py`
+* execute `python src\generate_pdf.py`
+
+4. Final Report PDF generated in root
+* Open in File Explorer to Analyze Results
