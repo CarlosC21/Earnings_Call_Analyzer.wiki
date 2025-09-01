@@ -7,3 +7,10 @@ Download the latest release from the following link. Go to the `.zip`:
 # Extract the Program 
 
 Extract all and choose folder for contents.
+
+# Run Project in Visual Studio Code
+
+- Paste Earnings Call in 
+* Earnings_Call_Analyzer/data/transcripts 
+* Use same .txt file present
+* Follow format: ticker_quarter_month_day_year.txt
