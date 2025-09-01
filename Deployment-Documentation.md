@@ -10,7 +10,7 @@ Extract all and choose folder for contents.
 
 # Run Project in Visual Studio Code
 
-- Paste Earnings Call in 
+1. Paste Earnings Call in 
 * Earnings_Call_Analyzer/data/transcripts 
 * Use same .txt file present
 * Follow format: ticker_quarter_month_day_year.txt
