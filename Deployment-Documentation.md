@@ -18,7 +18,8 @@ Extract all and choose folder for contents.
 2. Provide Earnings Day with respective Ticker in:
 * Earnings_Call_Analyzer/data/earnings_dates.csv
 
-3. `cd to Earnings_Call_analyzer`
+3. To Execute scripts change directory to:
+* `cd to Earnings_Call_analyzer`
 * execute `python src\enhanced_parse_transcripts.py`
 * execute `python src/price_data_collector.py`
 * execute `python src/sentiment_transcript.py`
