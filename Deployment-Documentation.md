@@ -25,5 +25,5 @@ Extract all and choose folder for contents.
 * execute `python src/sentiment_transcript.py`
 * execute `python src\generate_pdf.py`
 
-4. Final Report PDF generated in root
+4. Final Report PDF generated in root: final_report.pdf
 * Open in File Explorer to Analyze Results
