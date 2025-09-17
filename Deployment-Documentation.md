@@ -20,10 +20,10 @@ Extract all and choose folder for contents.
 
 3. To Execute scripts change directory to:
 * `cd to Earnings_Call_analyzer`
-* execute `python src\enhanced_parse_transcripts.py`
+* execute `python src/enhanced_parse_transcripts.py`
 * execute `python src/price_data_collector.py`
 * execute `python src/sentiment_transcript.py`
-* execute `python src\generate_pdf.py`
+* execute `python src/generate_pdf.py`
 
 4. Final Report PDF generated in root: final_report.pdf
 * Open in File Explorer to Analyze Results
